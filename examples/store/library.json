@@ -1,0 +1,41 @@
+{
+  "project": "library",
+  "snapshot": {
+    "text": "A fictional library lends illustrated field guides.",
+    "source": "example:library/overview"
+  },
+  "records": [
+    {
+      "key": "catalog",
+      "version": 1,
+      "status": "confirmed",
+      "terms": [
+        "분류",
+        "catalog"
+      ],
+      "text": "Sort all guides by arrival date.",
+      "source": "example:library/v1"
+    },
+    {
+      "key": "catalog",
+      "version": 2,
+      "status": "confirmed",
+      "terms": [
+        "분류",
+        "catalog"
+      ],
+      "text": "Group field guides by subject before sorting by title.",
+      "source": "example:library/v2"
+    },
+    {
+      "key": "other",
+      "version": 1,
+      "status": "confirmed",
+      "terms": [
+        "반납"
+      ],
+      "text": "Returned guides wait on a separate shelf.",
+      "source": "example:library/other"
+    }
+  ]
+}

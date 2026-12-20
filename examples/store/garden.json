@@ -1,0 +1,44 @@
+{
+  "project": "garden",
+  "snapshot": {
+    "text": "A fictional rooftop garden monitors seedlings.",
+    "source": "example:garden/overview"
+  },
+  "records": [
+    {
+      "key": "watering",
+      "version": 1,
+      "status": "confirmed",
+      "terms": [
+        "물주기",
+        "watering"
+      ],
+      "text": "Water seedlings at noon.",
+      "source": "example:garden/v1"
+    },
+    {
+      "key": "watering",
+      "version": 2,
+      "status": "confirmed",
+      "terms": [
+        "물주기",
+        "watering"
+      ],
+      "text": "Water seedlings early in the morning.",
+      "source": "example:garden/v2"
+    },
+    {
+      "key": "other",
+      "version": 1,
+      "status": "confirmed",
+      "terms": [
+        "파종"
+      ],
+      "text": "Sow the demonstration seeds in labeled containers.",
+      "source": "example:garden/other"
+    }
+  ],
+  "next_steps": {
+    "check-seedlings": "Check 물주기 for the demonstration seedlings."
+  }
+}

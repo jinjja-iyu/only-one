@@ -1,0 +1,41 @@
+{
+  "project": "studio",
+  "snapshot": {
+    "text": "A fictional pottery studio tracks shared tools.",
+    "source": "example:studio/overview"
+  },
+  "records": [
+    {
+      "key": "tools",
+      "version": 1,
+      "status": "confirmed",
+      "terms": [
+        "도구",
+        "tools"
+      ],
+      "text": "Leave tools on the workbench.",
+      "source": "example:studio/v1"
+    },
+    {
+      "key": "tools",
+      "version": 2,
+      "status": "confirmed",
+      "terms": [
+        "도구",
+        "tools"
+      ],
+      "text": "Return clean tools to the labeled tray.",
+      "source": "example:studio/v2"
+    },
+    {
+      "key": "other",
+      "version": 1,
+      "status": "confirmed",
+      "terms": [
+        "유약"
+      ],
+      "text": "Label each glaze sample with its batch number.",
+      "source": "example:studio/other"
+    }
+  ]
+}
